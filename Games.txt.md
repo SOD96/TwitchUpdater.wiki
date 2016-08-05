@@ -26,22 +26,22 @@ All you need to do, is copy the "GarrysMod" Section and everything within those 
 So let's say you wanted to add overwatch to the list.... it would look like this.
 
 
-{
-	"games": {
-		"World of Warcraft": {
-			"name": "World Of Warcraft: Warlords Of Draenor",
-			"title": "Kickass Streaming Leveling",
-		},
-		"GarrysMod": {
-			"name": "Garry's Mod",
-			"title": "GMOD Fun",
-		},
-		"Overwatch": {
-			"name": "Overwatch",
-			"title": "Overwatch Fun Stuff!",
-		},
-	}
-}
+    {
+    	"games": {
+    		"World of Warcraft": {
+    			"name": "World Of Warcraft: Warlords Of Draenor",
+    			"title": "Kickass Streaming Leveling",
+    		},
+    		"GarrysMod": {
+    			"name": "Garry's Mod",
+    			"title": "GMOD Fun",
+    		},
+    		"Overwatch": {
+    			"name": "Overwatch",
+    			"title": "Overwatch Fun Stuff!",
+    		},
+    	}
+    }
 
 The name section means what the Game played is going to be.
 
