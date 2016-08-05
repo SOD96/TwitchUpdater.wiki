@@ -7,18 +7,18 @@ In order to add a game you need to either understand a bit of JSON or know how t
 The standard Games.txt file looks like this.
 
 
-{
-	"games": {
-		"World of Warcraft": {
-			"name": "World Of Warcraft: Warlords Of Draenor",
-			"title": "Kickass Streaming Leveling",
-		},
-		"GarrysMod": {
-			"name": "Garry's Mod",
-			"title": "GMOD Fun",
-		},
-	}
-}
+    {
+    	"games": {
+    		"World of Warcraft": {
+    			"name": "World Of Warcraft: Warlords Of Draenor",
+    			"title": "Kickass Streaming Leveling",
+    		},
+    		"GarrysMod": {
+    			"name": "Garry's Mod",
+    			"title": "GMOD Fun",
+    		},
+    	}
+    }
 
 
 All you need to do, is copy the "GarrysMod" Section and everything within those brackets down one. Make sure there is a comma after the last bracket.
